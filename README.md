@@ -6,7 +6,6 @@
   <a href="https://linkedin.com/in/huyhocdata"><img src="assets/contact-linkedin.svg" height="40" alt="LinkedIn" /></a>&nbsp;
   <a href="mailto:hdang1696@gmail.com"><img src="assets/contact-email.svg" height="40" alt="Email: hdang1696@gmail.com" /></a>&nbsp;
   <a href="https://huggingface.co/huyydangg"><img src="assets/contact-huggingface.svg" height="40" alt="Hugging Face" /></a>&nbsp;
-  <a href="https://www.tiktok.com/@quanghuyai"><img src="assets/contact-tiktok.svg" height="40" alt="TikTok @quanghuyai" /></a>
 </p>
 
 ## About me
