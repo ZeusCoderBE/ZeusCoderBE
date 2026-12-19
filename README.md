@@ -13,10 +13,20 @@
 
 AI Engineer with nearly 3 years of experience designing, developing, and optimizing production-grade LLM applications, RAG pipelines, and multi-agent systems across the finance, stock market, and legal domains. Experienced in LLM serving, retrieval optimization, AI infrastructure, and building scalable, cost-efficient AI solutions for enterprise environments.
 
-- 🎓 Bachelor of Engineering in Data Engineering, **Ho Chi Minh City University of Technology and Engineering**
-- 🏆 GPA **3.61/4**, **Top 3** in Data Engineering cohort 21
-- 🎯 Aiming for **Senior AI Engineer** within 3 years
-- 🎬 I share what I learn about AI on TikTok: [@quanghuyai](https://www.tiktok.com/@quanghuyai)
+- 🎓 **B.Eng. in Data Engineering** from Ho Chi Minh City University of Technology and Engineering.
+- 🏆 **GPA: 3.61/4.0** | Graduated **Top 3** in the Data Engineering program (Cohort 21).
+- 🚀 Focused on advancing AI engineering through building scalable LLM applications, multi-agent systems, and production-grade AI solutions.
+- 🎬 Sharing my AI learning journey and technical insights on TikTok: [@quanghuyai](https://www.tiktok.com/@quanghuyai).
+
+## Technical Stack
+
+- **Languages:** Python, SQL, C++
+- **AI/ML:** PyTorch, Transformers, Scikit-learn
+- **LLM Engineering:** RAG, Multi-Agent Systems,
+  LangChain, LangGraph, MCP
+- **Databases:** PostgreSQL, Qdrant, Redis
+- **Infrastructure:** FastAPI, Docker, vLLM,
+  Kafka, CUDA
 
 ## Open source
 
