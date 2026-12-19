@@ -15,7 +15,6 @@ AI Engineer with nearly 3 years of experience designing, developing, and optimiz
 - 🎓 **B.Eng. in Data Engineering** from Ho Chi Minh City University of Technology and Engineering.
 - 🏆 **GPA: 3.61/4.0** | Graduated **Top 3** in the Data Engineering program (Cohort 21).
 - 🚀 Focused on advancing AI engineering through building scalable LLM applications, multi-agent systems, and production-grade AI solutions.
-- 🎬 Sharing my AI learning journey and technical insights on TikTok: [@quanghuyai](https://www.tiktok.com/@quanghuyai).
 
 ## Technical Stack
 
